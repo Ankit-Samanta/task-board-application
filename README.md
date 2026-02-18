@@ -8,7 +8,7 @@ This project was created as part of a Frontend Internship assignment.
 ## 🔗 Live Demo
 
  Deployed URL:  
-PASTE_YOUR_DEPLOYED_URL_HERE
+https://task-board-application-peach.vercel.app/
 
 ---
 
